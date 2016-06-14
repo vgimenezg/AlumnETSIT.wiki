@@ -21,14 +21,27 @@ Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Unive
 
 ## Tecnologías
 ### [[Lenguaje de programación|lenguaje-de-programacion]]
-Esta sección contiene información y enlaces de insterés al lenguaje de programación Javascript y el estándar ECMAScript 6.
+Esta sección contiene información y enlaces de interés al lenguaje de programación Javascript y el estándar ECMAScript 6.
+
+### [[Sistema operativo|sistema-operativo]]
+Esta sección contiene información sobre el sistema operativo Android.
 
 ### [[Framework|framework]]
+Esta sección contiene información acerca del framework Meteor, sobre el que se construirá la aplicación.
 
 ### [[Bases de datos|bases-de-datos]]
+Esta sección contiene información acerca de las tecnologías de almacenamiento de datos.
+
+### [[Integración dispositgivo móvil|integracion-dispositivo-móvil]]
+Esta sección incluye información sobre las tecnologías de integración con dispositivos móviles.
+
+### [[Front end|front-end]]
+Esta sección contiene información sobre tecnologías de front end sobre las que puede desarrollarse la lógica del cliente.
+
+### [[Look and feel|look-and-feel]]
+Esta sección contiene información acerca de tecnologías para el desarrollo de la interfaz gráfica.
 
 ***
 
 ## Entorno
 ### IDEs
-#### Atom
