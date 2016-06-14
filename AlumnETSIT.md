@@ -1,0 +1,34 @@
+# AlumnETSIT
+Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Universidad Rey Juan Carlos. Enfocada al sector de las TIC. Tiene como objetivo aportar a los usuarios información acerca del estado laboral del sector. Desarrollada como aplicación para dispositivo móvil.
+
+***
+
+## Requisitos
+### Privacidad
+* Los usuarios tienen total control de la privacidad de la información que publican. En última instancia siempre deciden que información les es mostrada al resto de usuarios mediante algún mecanismo que permita aceptar compartir información bajo demanda de otros usuarios.
+* Por lo tanto toda información publicada por el usuario y almacenada en el servidor debe almacenarse encriptada.
+* Como alternativa la información podría almacenarse en el terminal de cada usuario.
+
+### Una versión estable
+* Se tratará de que al final de cada hito exista una versión estable de la aplicación apta para ser utilizada por los usuarios.
+* Por ello, en cada hito se definirá una funcionalidad acotada que debe ser completada para la siguiente versión.
+
+### Integración con APIs externas
+* Los usuarios podrán realizar la autenticación mediante servicios de redes externas más utilizadas (p. ej. Facebook, LinkedIn, Google+).
+* Del mismo modo, los usuarios obtendrán información personal (de perfil) de las APIs de estas redes.
+
+***
+
+## Tecnologías
+### [[Lenguaje de programación|lenguaje-de-programacion]]
+Esta sección contiene información y enlaces de insterés al lenguaje de programación Javascript y el estándar ECMAScript 6.
+
+### [[Framework|framework]]
+
+### [[Bases de datos|bases-de-datos]]
+
+***
+
+## Entorno
+### IDEs
+#### Atom
