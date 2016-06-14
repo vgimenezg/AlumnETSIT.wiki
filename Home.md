@@ -29,7 +29,7 @@ Esta sección contiene información sobre el sistema operativo Android.
 ### [[Framework|framework]]
 Esta sección contiene información acerca del framework Meteor, sobre el que se construirá la aplicación.
 
-### [[Bases de datos|bases-de-datos]]
+### [[Datos|datos]]
 Esta sección contiene información acerca de las tecnologías de almacenamiento de datos.
 
 ### [[Integración dispositgivo móvil|integracion-dispositivo-móvil]]
