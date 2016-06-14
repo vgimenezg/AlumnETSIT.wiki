@@ -32,7 +32,7 @@ Esta sección contiene información acerca del framework Meteor, sobre el que se
 ### [[Datos|datos]]
 Esta sección contiene información acerca de las tecnologías de almacenamiento de datos.
 
-### [[Integración dispositgivo móvil|integracion-dispositivo-móvil]]
+### [[Integración dispositivos móviles|integracion-dispositivo-movil]]
 Esta sección incluye información sobre las tecnologías de integración con dispositivos móviles.
 
 ### [[Front end|front-end]]
