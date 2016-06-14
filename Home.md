@@ -20,7 +20,7 @@ Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Unive
 ***
 
 ## Tecnologías
-### [[Lenguaje de programación|lenguaje-de-programacion]]
+### [[Lenguaje de programación|Lenguaje-de-programación]]
 Esta sección contiene información y enlaces de interés al lenguaje de programación Javascript y el estándar ECMAScript 6.
 
 ### [[Sistema operativo|sistema-operativo]]
