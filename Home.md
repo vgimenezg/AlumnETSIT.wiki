@@ -17,6 +17,25 @@ Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Unive
 * Los usuarios podrán realizar la autenticación mediante servicios de redes externas más utilizadas (p. ej. Facebook, LinkedIn, Google+).
 * Del mismo modo, los usuarios obtendrán información personal (de perfil) de las APIs de estas redes.
 
+### Cuestionario (provisional)
+* Del 1 al 5, ¿cómo evaluaría la transparencia salarial que ofrece al empleado la empresa donde trabaja?
+* Del 1 al 5, en base a las tareas y responsabilidad que requiere su puesto de trabajo, ¿cómo de bien pagado se siente?
+* ¿Creé que sería de interés para usted conocer el rango salarial de sus compañeros y superiores?
+* ¿Qué valor cree que añadiría conocer esa información? Ninguno, Confianza, Igualdad, Motivación.
+* ¿Sigue en contacto con antiguos compañeros?
+* ¿Tiene conocimiento de sus correspondientes carreras profesionas? 
+* ¿Y de sus condiciones salariales?
+* ¿A que rango salarial le parece que podría acceder una vez finalizados sus estudios, en los primeros 2 años?
+* ¿Y en los primeros 4 años?
+* ¿Y en los primero 6 años?
+Hasta 12.000 / entre 12.000 - 18.000 / 18.000-23.000/ 23.000-28.000/ más de 28.000
+* ¿Estarías dispuesto a dar a conocer tu salario, de forma anónima?
+* ¿Y a personas a las que tu elegieras?
+* Del 1 al 5, como le parecen de adecuadas estas redes sociales para compartir información laboral?
+
+De aquí se puede sacar alguna idea, aunque es un poco general:
+https://www.encuestafacil.com/RespWeb/Cuestionarios.aspx?EID=1175269&FRO=Qn&MSJ=NO#Inicio
+
 ***
 
 ## Tecnologías
