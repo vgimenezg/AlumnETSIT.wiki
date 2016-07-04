@@ -60,8 +60,6 @@ A través de las siguientes lecturas hemos obtenido ideas y políticas que se ll
 
 Respecto a lo que privacidad se refiere, nos apoyaremos en estas lecturas:
 
- Estudiar estas referencias para la parte de privacidad:
-
 Small data:
  * http://www.theguardian.com/news/datablog/2013/apr/25/forget-big-data-small-data-revolution
 
@@ -69,8 +67,9 @@ Small data:
 
  * http://http://martinfowler.com/articles/serverless.html?utm_content=buffer18189&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
-Mylar: 
- *https://people.csail.mit.edu/nickolai/papers/popa-mylar-login.pdf
+Mylar:  
+
+ * https://people.csail.mit.edu/nickolai/papers/popa-mylar-login.pdf
 
 ***
 ## Tecnologías
