@@ -41,7 +41,24 @@ De aquí se puede sacar alguna idea, aunque es un poco general:
 https://www.encuestafacil.com/RespWeb/Cuestionarios.aspx?EID=1175269&FRO=Qn&MSJ=NO#Inicio
 
 ***
+## Referencias.
 
+Para la toma de requisitos, hemos necesitado explorar el contexto en el que la app tendrá lugar.
+A través de las siguientes lecturas hemos obtenido ideas y políticas que se llevan a cabo en las empresas en relación con los salarios y todo lo que ello implica.
+
+https://www.shrm.org/publications/hrmagazine/editorialcontent/2014/0914/pages/0914-salary-transparency.aspx
+
+:https://www.linkedin.com/pulse/sorry-recruiters-youre-getting-my-salary-history-liz-ryan
+
+http://www.wsj.com/articles/open-salaries-the-good-the-bad-and-the-awkward-1452624480
+
+https://techcrunch.com/2015/03/21/why-an-open-salary-policy-always-beats-secrecy/
+
+http://www.businessinsider.com/whole-foods-employees-have-open-salaries-2014-3
+
+http://www.theatlantic.com/business/archive/2014/07/when-the-boss-says-dont-tell-your-coworkers-how-much-you-get-paid/374467/
+
+***
 ## Tecnologías
 ### [[Lenguaje de programación|Lenguaje-de-programación]]
 Esta sección contiene información y enlaces de interés al lenguaje de programación Javascript y el estándar ECMAScript 6.
