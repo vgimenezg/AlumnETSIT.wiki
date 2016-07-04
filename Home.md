@@ -65,7 +65,7 @@ Small data:
 
  * http://cacm.acm.org/magazines/2014/4/173218-small-data-where-n-me/fulltext
 
- * http://http://martinfowler.com/articles/serverless.html?utm_content=buffer18189&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+ * http://martinfowler.com/articles/serverless.html?utm_content=buffer18189&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
 Mylar:  
 
