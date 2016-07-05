@@ -1,3 +1,16 @@
+### Aplicaciones de referencia
+Productos relacionados:
+   * Payscale: Nos permite hacernos una idea de la cantidad de variables que determinan un salario justo.
+   * Salary.com
+   * SalaryExpert
+   * Glassdoor 
+   * Turtl
+
+Apps de empleo con las que buscaremos diferenciarnos (Incluso reutilizar algún recurso via Api)
+   * Indeed.com
+   * Monster.com
+   * Infojobs.com
+   * LinkedIn
 
 ### Referencias Bibliográficas
 
@@ -23,7 +36,7 @@ A través de las siguientes lecturas hemos obtenido ideas y políticas que se ll
 
 * [When the Boss Says, 'Don't Tell Your Coworkers How Much You Get Paid'] (http://www.theatlantic.com/business/archive/2014/07/when-the-boss-says-dont-tell-your-coworkers-how-much-you-get-paid/374467/)
 
-#### Privacidad
+### Privacidad
 Respecto a lo que privacidad se refiere, nos apoyaremos en estas lecturas:
 
 Small data:
