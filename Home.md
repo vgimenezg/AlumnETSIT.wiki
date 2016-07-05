@@ -41,9 +41,9 @@ De aquí se puede sacar alguna idea, aunque es un poco general:
 https://www.encuestafacil.com/RespWeb/Cuestionarios.aspx?EID=1175269&FRO=Qn&MSJ=NO#Inicio
 
 ***
-## Referencias.
+## [[Referencias|Referencias]]
 
-Aquí pueden consultarse las referencias que estamos utilizando para documentarnos. Nos están siendo útiles para entender el contexto en que tendrá lugar la aplicación, así como aspectos de privacidad y diseño de la misma.
+Esta sección contiene las referencias que estamos utilizando para el proceso de documentación y toma de requisitos. Nos están permitiendo entender el contexto en que tendrá lugar la aplicación, así como aspectos de privacidad y diseño de la misma.
 
 ***
 ## Tecnologías
