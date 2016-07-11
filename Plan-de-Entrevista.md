@@ -1,3 +1,14 @@
+Introducción
+
+Creemos que en ocasiones los jóvenes sin experiencia o con poca experiencia, nos encontramos desinformados acerca del mercado laboral y sin orientación de dónde encontrar las mejores oportunidades profesionales.
+
+Buscamos desarrollar una aplicación que sirva como herramienta para la orientacion laboral dentro del sector TIC,
+dicha aplicación se basará en la información que los usuarios compartan de forma privada y buscará cubrir la necesidad que existe respecto a este tema.
+
+Por ello nos gustaría conocer tu opinión e incluso experiencias propias, a cerca de lo que a la búsqueda de empleo se refiere; los medios que utilizas, las expectativas que tienes como profesional o futuro profesional del sector TIC...
+
+Buscamos TU colaboración y para ello te pedimos que contestes a una seria de preguntas, totalmente abiertas y anónimas, que esperamos te hagan reflexionar y aportar grandes ideas, para así poder convertir este proyecto de fin de grado, en algo útil y al alcance de la comunidad de estudiantes.
+
 Conocimiento del tema
 
 * Del 1 al 5, ¿En base a su experiencia propia, cómo evaluaría la transparencia salarial que ofrecen las empresas a los empleados?
