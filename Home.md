@@ -24,6 +24,12 @@ Esta sección contiene un guión de cuestiones con las que pretendemos sacar la 
 De aquí se puede sacar alguna idea, aunque es un poco general:
 https://www.encuestafacil.com/RespWeb/Cuestionarios.aspx?EID=1175269&FRO=Qn&MSJ=NO#Inicio
 
+Formulario Google Forms (Vista previa):
+https://docs.google.com/forms/d/e/1FAIpQLSeJwSLKmMnNO_geI-a7V-dWqP3UkDWhdkBZBXYPwgdljjARkA/viewform
+
+Formulario Google Forms (Vista colaborador - falta añadir cuenta google):
+https://docs.google.com/forms/d/1V6zmN3bz6B7VCg-5f2goKx0JopHhopLG5mXhsTNLP-M/edit?usp=sharing
+
 ***
 ## [[Referencias|Referencias]]
 
