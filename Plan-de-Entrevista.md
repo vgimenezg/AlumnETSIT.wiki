@@ -4,7 +4,9 @@ Conocimiento del tema
 * Como de informado considera que está del mercado laboral y rangos salariales de su sector?
 * ¿Creé que sería de interés para usted conocer el rango salarial de sus compañeros y superiores?
 * ¿Qué valor cree que añadiría conocer esa información? Ninguno, Confianza, Igualdad, Motivación.
+
 Situación
+
 * ¿En que situación se encuentra actualmente? (Marque tantas como cumpla)
       - Únicamente estudiando
       - Buscando prácticas o trabajo activamente.
