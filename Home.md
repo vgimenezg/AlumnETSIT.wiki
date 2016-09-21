@@ -18,7 +18,7 @@ Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Unive
 * Del mismo modo, los usuarios obtendrán información personal (de perfil) de las APIs de estas redes.
 
 #### [[Plan de Entrevista|plan-de-entrevista]] 
-(A completar)
+
 Esta sección contiene un guión de cuestiones con las que pretendemos sacar la máxima información a un público objetivo, para así poder afinar los requisitos iniciales de la aplicación.
 
 De aquí se puede sacar alguna idea, aunque es un poco general:
