@@ -38,24 +38,22 @@ Hemos obtenido 24 respuestas al cuestionario que difundimos, de las cuales hemos
 
 Analizando estos resultados, podemos sacar las siguientes conclusiones y neuvas ideas:
 
-** Compartir el salario de forma pública, aportaría a los usuarios lo mismo que hacerlo de forma anónima
+- Compartir el salario de forma pública, aportaría a los usuarios lo mismo que hacerlo de forma anónima
 Por lo que desechamos la opción de compartirlo publicamente ya que el 45% no estarían dispuestos.
 Es interesante que exista tan poca diferencia entre la gente que facilitaría el salario con la opción b, y la gente lo que haría através de la opcion c.
 
-** Llegamos a la conclusión que hay un tema que preocupa, la intromisión de las empresas mediante el uso de nuestra aplicación en dos sentidos:
+- Llegamos a la conclusión que hay un tema que preocupa, la intromisión de las empresas mediante el uso de nuestra aplicación en dos sentidos:
 
  Que una empresa conozca tu salario actual, y que utilice esa información para hacer una oferta baja.
  Que la empresa (princiaplmente las pequeñas) sean reaccias a que compartes esa información
 
-** En un principio, pensamos que sería interesante vincular perfiles de usuarios a empresas, y con ello garantizar que la información que ofrecen los usuarios es fiable. Es decir, que un usuario tenga que registrar que trabaja o ha trabajado en una determinada empresa para poder puntuarla, o facilitar el salario en dicha empresa.
+- En un principio, pensamos que sería interesante vincular perfiles de usuarios a empresas, y con ello garantizar que la información que ofrecen los usuarios es fiable. Es decir, que un usuario tenga que registrar que trabaja o ha trabajado en una determinada empresa para poder puntuarla, o facilitar el salario en dicha empresa.
 Esta idea nos hizo darnos cuenta, de que esta vinculación hace que la infomación sea rastreable.
 
-** Consideramos que sería interesante que nuestra aplicación tuviese un buscador de empresas, pero que también un usuario pueda obtener información estadística salarial (anónima) en base a otros criterios como experiencia,  tecnología, zona geográfica...
+- Consideramos que sería interesante que nuestra aplicación tuviese un buscador de empresas, pero que también un usuario pueda obtener información estadística salarial (anónima) en base a otros criterios como experiencia,  tecnología, zona geográfica...
 
-** Algo fundamental que la aplicación debe ofrecer, es dar al usuario el control sobre la información de decide compartar en cada momento (foto, nombre, experiencia, empresa, salario, salario solo para estadísticas... )
+- Algo fundamental que la aplicación debe ofrecer, es dar al usuario el control sobre la información de decide compartar en cada momento (foto, nombre, experiencia, empresa, salario, salario solo para estadísticas... )
 
-** Ampliando el público objetivo de la aplicación (estudiantes y profesionales), podría existir la opción de que las experiencias de los usuarios fueran profesionales o bien formativas. 
+- Ampliando el público objetivo de la aplicación (estudiantes y profesionales), podría existir la opción de que las experiencias de los usuarios fueran profesionales o bien formativas. 
 Y enfocando la aplicación hacia la parte formativa ( quizá otra aplicación diferente, o una extensión de la misma), podríamos hacer que el profesorado interactuase con los alumnos, compartiendo información sobre tecnologías mas demandadas, cursos extracurriculares que sean de interés para los alumnos, ofertas de práctias que llegan a la universidad etc...
-
-
 
