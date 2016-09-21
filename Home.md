@@ -30,6 +30,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSeJwSLKmMnNO_geI-a7V-dWqP3UkDWhdkBZBXYP
 Formulario Google Forms (Vista colaborador):
 https://docs.google.com/forms/d/1V6zmN3bz6B7VCg-5f2goKx0JopHhopLG5mXhsTNLP-M/edit?usp=sharing
 
+Conclusiones e ideas obtenidas de las [[respuestas a la entrevista|Conclusiones-de-la-entrevista]]
 ***
 ## [[Referencias|Referencias]]
 
