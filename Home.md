@@ -21,9 +21,6 @@ Red social de ámbito laboral, para alumnos y ex alumnos de la ETSIT de la Unive
 
 Esta sección contiene un guión de cuestiones con las que pretendemos sacar la máxima información a un público objetivo, para así poder afinar los requisitos iniciales de la aplicación.
 
-De aquí se puede sacar alguna idea, aunque es un poco general:
-https://www.encuestafacil.com/RespWeb/Cuestionarios.aspx?EID=1175269&FRO=Qn&MSJ=NO#Inicio
-
 Formulario Google Forms (Vista previa):
 https://docs.google.com/forms/d/e/1FAIpQLSeJwSLKmMnNO_geI-a7V-dWqP3UkDWhdkBZBXYPwgdljjARkA/viewform
 
