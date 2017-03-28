@@ -34,6 +34,10 @@ Conclusiones e ideas obtenidas de las [[respuestas a la entrevista|Conclusiones-
 Esta sección contiene las referencias que estamos utilizando para el proceso de documentación y toma de requisitos. Nos están permitiendo entender el contexto en que tendrá lugar la aplicación, así como aspectos de privacidad y diseño de la misma.
 
 ***
+## [[Diseño|Diseño]]
+Esta sección contiene información acerca del diseño de la aplicación.
+
+***
 ## Tecnologías
 #### [[Lenguaje de programación|Lenguaje-de-programación]]
 Esta sección contiene información y enlaces de interés al lenguaje de programación Javascript y el estándar ECMAScript 6.
