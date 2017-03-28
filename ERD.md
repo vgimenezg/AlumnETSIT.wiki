@@ -1,5 +1,5 @@
 ## Instalación
-La documentación de la herramienta se encuentra en [este enlace](https://github.com/BurntSushi/erd).
+La documentación de la herramienta se encuentra en [este enlace](https://github.com/BurntSushi/erd) e incluye una *nota para OSX*.
 A continuación una pequeña guía sobre como instalarla.
 
 * Instalar Haskell desde [aquí](https://www.haskell.org/platform/).
@@ -18,4 +18,4 @@ La instalación genera un ejecutable _erd.exe_ (Windows) en ./dist/build/erd que
 ## Uso
 Una vez generado el ejecutable _erd.exe_ y dado un archivo fuente _input.erd_:
 `$ erd.exe -i input.er -o output.pdf`
-Genera un PDF con el diagrama entidad relación.
+genera un PDF con el diagrama entidad relación.
